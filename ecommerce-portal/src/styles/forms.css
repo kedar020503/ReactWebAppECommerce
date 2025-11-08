@@ -1,0 +1,95 @@
+.form-card {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 45px rgba(20, 24, 31, 0.12);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-card h2 {
+  margin: 0;
+  text-align: center;
+}
+
+.form-toggle {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.form-toggle button {
+  padding: 0.65rem;
+  border-radius: 0.85rem;
+  border: 1px solid #d6dae0;
+  background: #f5f6f8;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-toggle button.active {
+  background: #14181f;
+  color: #fff;
+  border-color: #14181f;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d6dae0;
+  font: inherit;
+}
+
+.form-grid button {
+  padding: 0.85rem 1rem;
+  border-radius: 0.9rem;
+  border: none;
+  background: #2de1a3;
+  color: #111;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.form-grid button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(45, 225, 163, 0.25);
+}
+
+.form-grid button:disabled {
+  background: #a1a7b3;
+  cursor: not-allowed;
+}
+
+.form-error {
+  color: #ff5a5f;
+  font-size: 0.9rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0 16px 38px rgba(20, 24, 31, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+

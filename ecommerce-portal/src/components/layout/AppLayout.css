@@ -1,0 +1,66 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background: #f5f6f8;
+  color: #1a1d23;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #14181f;
+  color: #fff;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: #d4d7dd;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+.logout-btn {
+  background: #ff5a5f;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #ff787c;
+}
+
+.app-main {
+  padding: 2rem;
+}
+
+.app-footer {
+  padding: 1rem 2rem;
+  background: #14181f;
+  color: #d4d7dd;
+  font-size: 0.85rem;
+  text-align: center;
+}
+

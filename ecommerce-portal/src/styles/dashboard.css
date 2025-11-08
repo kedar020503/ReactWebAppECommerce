@@ -1,0 +1,59 @@
+.dashboard-grid {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.insight-label {
+  display: block;
+  font-size: 0.85rem;
+  color: #6a6f7a;
+}
+
+.insight-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f0f2f5;
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+  background: #f9fafc;
+}
+
+table button {
+  padding: 0.45rem 0.85rem;
+  border-radius: 0.65rem;
+  border: none;
+  background: #ff5a5f;
+  color: #fff;
+  cursor: pointer;
+}
+
+table button:hover {
+  background: #ff787c;
+}
+
